@@ -1,0 +1,15 @@
+runtime-data/*
+!runtime-data/seed.json
+frontend/node_modules/
+frontend/dist/
+backend/target/
+backend/.h2.server.properties
+*.mv.db
+*.trace.db
+__pycache__/
+.venv/
+.env
+EQUIFARMA.xlsx
+CATALOGO EQUIFARMA_2026_101126_PL.pdf
+Equifarma_Recursos/referencias/
+stitch_equifarma_desing/
